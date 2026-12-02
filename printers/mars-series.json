@@ -247,8 +247,8 @@
     "networkSupport": null,
     "networkFilter": "Mars 2",
     "buildVolumeMm": {
-      "width": 130.56,
-      "depth": 82.62,
+      "width": 82.62,
+      "depth": 130.56,
       "height": 160
     },
     "pixelSize": {
@@ -260,8 +260,8 @@
       "description": "4-bit color depth, 16 grayscale levels for anti-aliasing"
     },
     "display": {
-      "resolutionX": 2560,
-      "resolutionY": 1620,
+      "resolutionX": 1620,
+      "resolutionY": 2560,
       "outputFormat": ".ctb",
       "formatVersion": "v2",
       "settingsMode": "simple",
